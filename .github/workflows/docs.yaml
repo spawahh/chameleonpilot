@@ -35,7 +35,7 @@ jobs:
     - name: Build docs
       run: |
         git lfs pull
-        pip install zensical
+        pip install zensical==0.0.46
         python scripts/docs.py build
 
     # Push to docs.comma.ai
